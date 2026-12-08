@@ -1,6 +1,6 @@
 # ---------------------------------------------------------------------------
 # Clone do servidor (repositório independente, origin mixelpixx/KiCAD-MCP-Server)
-# Fora do versionamento deste workspace: ver AGENTS.md, seção 3.
+# Fora do versionamento deste workspace: ver README.md, "Limitações conhecidas".
 # ---------------------------------------------------------------------------
 /KiCAD-MCP-Server/
 
@@ -78,6 +78,20 @@ Thumbs.db
 *.swo
 .idea/
 *.code-workspace
+
+# ---------------------------------------------------------------------------
+# KiCad — autosave, backups, relatórios e travas (complemento)
+# Os arquivos canônicos do projeto continuam versionados:
+#   .kicad_pro  .kicad_sch  .kicad_pcb  .kicad_sym  .kicad_mod  .kicad_dru  .kicad_wks
+# ---------------------------------------------------------------------------
+*-backups/
+*_autosave-*
+*-save.kicad_sch
+*-save.kicad_pcb
+*.bak
+*.rpt
+*.erc
+.history/
 
 # ---------------------------------------------------------------------------
 # Logs

@@ -1,0 +1,7435 @@
+(kicad_sch
+	(version 20260101)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a1b2c3d4-e5f6-7890-abcd-ef1234567890")
+	(paper "A3")
+	(lib_symbols
+	)
+	(symbol_instances
+	)
+	(symbol
+		(lib_id "Connector_Screw_Terminal:Mini_Fit_5.0mm")
+		(at 10 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a9060d16-5411-465e-a43f-29f6ad9b13f8")
+		(property "Reference" "J_IN"
+			(at 10 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "24V_IN"
+			(at 10 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal"
+			(at 10 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 10 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "5b7022cd-8e43-4e75-8851-895375f9488f")
+		)
+		(pin "2"
+			(uuid "5b113b09-b39b-42be-a646-c1e4a7b3af1a")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "J_IN")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 30 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d90cdeed-138f-4c3a-9dde-a843ffa3309b")
+		(property "Reference" "F1"
+			(at 30 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "15A/58V"
+			(at 30 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Fuse:Fuse_Littelfuse-LVR100"
+			(at 30 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 30 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "c76f4fa2-b5d7-41de-a61a-cd871ad81cf1")
+		)
+		(pin "2"
+			(uuid "07c057f6-87ad-41ea-953e-f3bd5607afd3")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_TVS")
+		(at 50 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3ab9b7c-dff0-4f85-acf8-cbd47708c987")
+		(property "Reference" "TVS1"
+			(at 50 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "SMBJ33A"
+			(at 50 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Diode_SMD:D_SMB"
+			(at 50 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 50 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "b48b41ff-38a8-4861-8880-4b21c0b81ff9")
+		)
+		(pin "2"
+			(uuid "c572ab63-d782-4f1b-8660-689a855c529b")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TVS1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Q_PMOS")
+		(at 70 35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f809d5de-c973-4297-86e3-030074e90892")
+		(property "Reference" "Q3"
+			(at 70 32.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "P-FET -100V/20A"
+			(at 70 37.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-3_TabPin2"
+			(at 70 40.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 70 42.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "D"
+			(uuid "eaa0e8d0-119a-4528-a42b-7e537cad7875")
+		)
+		(pin "G"
+			(uuid "7a8e023e-96ec-4535-a09c-8ff017c21442")
+		)
+		(pin "S"
+			(uuid "3cdfbe47-a772-4839-9753-acf87c8a049c")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 50 65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2c825773-2400-422d-b719-c597c49577b9")
+		(property "Reference" "C_bulk_24v"
+			(at 50 62.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100uF/50V"
+			(at 50 67.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm"
+			(at 50 70.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 50 72.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "68611f69-ed86-4618-91bf-614db5f156e1")
+		)
+		(pin "2"
+			(uuid "f8506310-d8f2-44bd-99cc-5cbfea03d4e3")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_bulk_24v")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 60 65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e889171-2a05-4043-863f-cfda7568746c")
+		(property "Reference" "C_bulk_24v_hf"
+			(at 60 62.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "10uF"
+			(at 60 67.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 60 70.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 60 72.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "f6f5418d-66d2-4897-b1db-3cd3948e7fc2")
+		)
+		(pin "2"
+			(uuid "102df652-81f4-4863-a3cd-ee7a72c9e989")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_bulk_24v_hf")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 80 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a20cf73b-a723-4bde-9a75-058a2fa17576")
+		(property "Reference" "R_gate_q3"
+			(at 80 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "10k"
+			(at 80 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 80 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 80 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "22532c16-446f-46fb-bf0e-7ca538b63fc2")
+		)
+		(pin "2"
+			(uuid "b4f6d00c-81e5-43d2-90a1-bb5cf2e9e66b")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_gate_q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 90 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "85368243-2746-4d62-90f8-c0a32263c7ac")
+		(property "Reference" "ZD1"
+			(at 90 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "12V"
+			(at 90 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 90 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 90 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "27bc0eea-d8bd-4025-b56d-08600855245b")
+		)
+		(pin "2"
+			(uuid "c3828fe6-b363-488d-a7ba-19d7bfd66c88")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "ZD1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 5 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68c4096b-782f-4a31-94e6-25a5edf78dff")
+		(property "Reference" "#PWR_FLAG"
+			(at 5 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 5 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 5 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "983073b1-ebaf-4b9e-a316-cc93b2daaff2")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#PWR_FLAG")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "+24V_IN"
+		(at 0 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "db84481e-6db8-4606-9d08-babbbd578b44")
+	)
+	(label "+24V_FUSED"
+		(at 35 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "497fc949-243d-4bc2-8b4c-3e182f4231c6")
+	)
+	(label "+24V_PROT"
+		(at 55 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "cc8f58a6-513e-4d15-81a8-d3824496f074")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50 75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f9e0f748-b240-4e71-8c12-ee9555aa51c6")
+		(property "Reference" "#GND"
+			(at 50 72.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND"
+			(at 50 77.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 50 82.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "479eb8bb-a9ff-4950-b691-03fb54eb7fbf")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 60 75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cb55ec2b-3ed2-4dbf-ace8-e07475c9b1c2")
+		(property "Reference" "#GND"
+			(at 60 72.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND"
+			(at 60 77.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 60 82.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "a4d51c7e-9b35-4467-ba69-241c32063a92")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Switching:TPS54260DGQ")
+		(at 110 45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df60547a-8c44-4a4b-8aad-fdcaee455560")
+		(property "Reference" "U7"
+			(at 110 42.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "TPS54260"
+			(at 110 47.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Package_SO:MSOP-10-1EP_3x3mm_P0.5mm_EP2.2x3.1mm_Mask1.83x1.89mm_ThermalVias"
+			(at 110 50.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 110 52.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "0478eb3a-0f94-4b4e-8c60-1a4d298b8b1b")
+		)
+		(pin "2"
+			(uuid "a06b96fa-fa15-434a-93de-045c7d08f1a0")
+		)
+		(pin "3"
+			(uuid "41b5bbab-712d-4148-ab92-b241037e174f")
+		)
+		(pin "4"
+			(uuid "a416a27e-6835-4c84-b226-82e3894966c2")
+		)
+		(pin "5"
+			(uuid "bb4c03dd-bc63-4144-806c-c745a3f4594c")
+		)
+		(pin "6"
+			(uuid "3ccf5531-e519-4a37-8c32-620b9f5d8ae6")
+		)
+		(pin "7"
+			(uuid "701c3e4e-70f6-4927-8f3d-7aa0a1db3e11")
+		)
+		(pin "8"
+			(uuid "26f20319-5b34-405e-8557-90b7f31c2aa5")
+		)
+		(pin "9"
+			(uuid "ceaf51de-8e60-4252-8d3f-1e9ac455b152")
+		)
+		(pin "10"
+			(uuid "741f3789-8cfd-43fe-ba19-6010ab3f65df")
+		)
+		(pin "11"
+			(uuid "164d2f47-4b89-473f-a3c8-d6c58d218bfe")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:L")
+		(at 140 35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bbdbd28d-335f-4bf8-a3ee-a6f33701bb78")
+		(property "Reference" "L_buck"
+			(at 140 32.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "10uH"
+			(at 140 37.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Inductor_SMD:L_Changjiang_FTC303010D"
+			(at 140 40.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 140 42.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "8818bb21-598e-4c5f-b3e3-b6334393da86")
+		)
+		(pin "2"
+			(uuid "0352bddc-3c92-4d3a-b56f-9311a9212d9a")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "L_buck")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 95 55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "41603c4c-e7d8-4cd0-968e-97e862244f44")
+		(property "Reference" "C_in"
+			(at 95 52.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "10uF/50V"
+			(at 95 57.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 95 60.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 95 62.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "d080b17d-7595-4af8-af6f-398f038e69fe")
+		)
+		(pin "2"
+			(uuid "a71ea009-9787-4678-8d0b-44e204d34525")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_in")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 145 55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3a102076-b3a8-451c-b442-a06ce80ca6a3")
+		(property "Reference" "C_out"
+			(at 145 52.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "22uF/10V"
+			(at 145 57.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 145 60.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 145 62.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "b6144402-58cc-479c-b2a8-87384a7f5945")
+		)
+		(pin "2"
+			(uuid "06dbea76-b2dd-42ae-b5b1-38c38106718e")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_out")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 130 30 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "23367829-b4f9-49ca-b5fb-5e45183f8083")
+		(property "Reference" "C_bst"
+			(at 130 27.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100nF"
+			(at 130 32.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 130 35.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 130 37.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "6db07670-0043-486e-8789-4c384057503f")
+		)
+		(pin "2"
+			(uuid "5a6c59dd-e781-454b-94d1-cae43691d12c")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_bst")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 95 35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "08c27ef1-2e10-4077-8ca7-aa2bc92c4c47")
+		(property "Reference" "R_t"
+			(at 95 32.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100k"
+			(at 95 37.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 95 40.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 95 42.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "b01c8708-a7df-4c36-a1b7-b4d6f6e82ee3")
+		)
+		(pin "2"
+			(uuid "cc254758-5d58-4e65-80a4-9767eac4771b")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_t")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 155 55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fa3f9ad0-f295-4c78-82d6-8f734ccd265a")
+		(property "Reference" "C_bulk_5v"
+			(at 155 52.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "47uF"
+			(at 155 57.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+			(at 155 60.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 155 62.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "d67abb7d-fe81-4a0c-8c71-108810de7a54")
+		)
+		(pin "2"
+			(uuid "f60d7b77-9867-403f-832b-f88186c8c785")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_bulk_5v")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 85 45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e30e40d-c013-4380-a064-6563a7cf4d62")
+		(property "Reference" "#PWR_FLAG"
+			(at 85 42.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 85 47.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 85 52.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "6272968b-5ec2-44c2-a881-139b43925951")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#PWR_FLAG")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "+24V_PROT"
+		(at 80 50 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "455420e3-5379-4fac-b14a-abc83fea9799")
+	)
+	(label "+5V"
+		(at 150 45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "08d1e9a6-dc74-42b7-a69a-cbd95c316a76")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 110 65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f7db81d7-0cc6-4f91-8a6e-1311cf789420")
+		(property "Reference" "#GND"
+			(at 110 62.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND"
+			(at 110 67.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 110 72.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "f16115b1-fdce-4d6d-87b9-7e6a85d36bb6")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Linear:AMS1117-3.3")
+		(at 190 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca90d792-197d-4507-b251-0676afac2484")
+		(property "Reference" "U8"
+			(at 190 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "AMS1117-3.3"
+			(at 190 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+			(at 190 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 190 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "a78fd72d-f59d-49d4-ba7c-2a4582208145")
+		)
+		(pin "2"
+			(uuid "8bc1c9ba-bebf-4e5c-973d-a7b87e69bb52")
+		)
+		(pin "3"
+			(uuid "293364e0-f3e8-4a9e-af64-47575c1e4758")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 175 50 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f9b31fb-52f6-4274-bd5f-19c9f77b583e")
+		(property "Reference" "C_in_ldo"
+			(at 175 47.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "10uF"
+			(at 175 52.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 175 55.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 175 57.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "60e56897-aeae-470d-b0a1-3c07087ae3d0")
+		)
+		(pin "2"
+			(uuid "7e178437-ac1b-404e-b474-fb59731f35d6")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_in_ldo")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 205 50 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "42eb36cc-f0a5-4b36-b5f0-470137b2f029")
+		(property "Reference" "C_out_ldo"
+			(at 205 47.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "22uF"
+			(at 205 52.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 205 55.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 205 57.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "aafc64fe-a079-4fe4-9fb1-2cf3592fcb78")
+		)
+		(pin "2"
+			(uuid "eb78eec2-fc1c-4a6e-ac36-090bd9592aaa")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_out_ldo")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 215 50 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06f5e7ba-1eb2-425b-9198-3b5b312dd4ba")
+		(property "Reference" "C_bulk_3v3"
+			(at 215 47.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "47uF"
+			(at 215 52.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D8.0mm_P3.50mm"
+			(at 215 55.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 215 57.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "6c8baec9-bb57-43bb-980c-df6f7edf4e1d")
+		)
+		(pin "2"
+			(uuid "31ad8d29-f8dc-4f47-b9de-a05a674f16d2")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_bulk_3v3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 165 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "caeb7e7c-bb13-408f-9e06-1d803bb2a211")
+		(property "Reference" "#PWR_FLAG"
+			(at 165 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 165 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 165 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "a2f78220-145c-4072-abdb-59f841d47f36")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#PWR_FLAG")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "+5V"
+		(at 160 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "847f3fe5-7d22-4830-9a67-abf192b85d7c")
+	)
+	(label "+3V3"
+		(at 210 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "d9b6d1a3-5176-4ca1-ac6f-4627c97edf6b")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 190 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "20bff429-47bf-4622-bdba-ff239e897a8a")
+		(property "Reference" "#GND"
+			(at 190 57.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND"
+			(at 190 62.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 190 67.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "cffbc5f7-907f-4286-907e-789bd288237f")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MCU_ST_STM32G4:STM32G474RETx")
+		(at 290 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a00a702-67af-4664-af30-7709f628e504")
+		(property "Reference" "U1"
+			(at 290 67.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "STM32G474RET6"
+			(at 290 72.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
+			(at 290 75.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 290 77.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "a1af0733-8395-4074-b32a-da55e526ad3e")
+		)
+		(pin "2"
+			(uuid "943eda38-4d3a-42fc-87c8-86171cabf3d2")
+		)
+		(pin "3"
+			(uuid "23ac2775-10aa-46c7-a82d-ccc32b0079f4")
+		)
+		(pin "4"
+			(uuid "237d0a38-77db-4b7b-81dd-dc451c4befd3")
+		)
+		(pin "5"
+			(uuid "cbd60ac2-0e04-4341-a253-746f235da3f4")
+		)
+		(pin "6"
+			(uuid "254e7645-e3bd-4c2c-b67e-9daedb422d1d")
+		)
+		(pin "7"
+			(uuid "5cf7da20-bae9-4bb3-9ee8-1280f173c887")
+		)
+		(pin "8"
+			(uuid "99e84391-2d3d-402d-9181-49f93d6eea3d")
+		)
+		(pin "9"
+			(uuid "eb437481-8c75-4541-9210-183a89eaca81")
+		)
+		(pin "10"
+			(uuid "22f1dab3-420a-421f-99cb-36f517782a1d")
+		)
+		(pin "11"
+			(uuid "0e405385-5cd9-4219-828e-1f03dff1fe05")
+		)
+		(pin "12"
+			(uuid "293817aa-86f3-40c4-bb56-17205d2ee325")
+		)
+		(pin "13"
+			(uuid "c343ca06-7e45-4c60-9d4a-db176949af15")
+		)
+		(pin "14"
+			(uuid "6e35fc51-9561-45a9-bbb9-1c92f0b47fa8")
+		)
+		(pin "15"
+			(uuid "e174a0ab-562c-4092-a925-f0b8f9c2dbfd")
+		)
+		(pin "16"
+			(uuid "9eb539de-2600-46ce-b5c4-d73865e84cfc")
+		)
+		(pin "17"
+			(uuid "0a98e43e-1ed7-4f8f-bf4d-f333c4ac96dc")
+		)
+		(pin "18"
+			(uuid "826271c0-b91c-4666-ad4a-25e9ded99df2")
+		)
+		(pin "19"
+			(uuid "21102a65-0ac5-44b4-aa61-e8536dfcc7fe")
+		)
+		(pin "20"
+			(uuid "b2f6e426-f674-48c3-9378-35bc89fc19c3")
+		)
+		(pin "21"
+			(uuid "63782e0d-2585-4179-8637-9bec81834a4b")
+		)
+		(pin "22"
+			(uuid "c22da208-8ab5-4f8c-89eb-7eddb205367a")
+		)
+		(pin "23"
+			(uuid "7789d339-66d5-41ae-8453-df8c5e9f40b2")
+		)
+		(pin "24"
+			(uuid "cce8593b-01a3-49f3-85ec-fec7d6c77b62")
+		)
+		(pin "25"
+			(uuid "b7d7e544-045c-437c-9317-9485e58f1b0a")
+		)
+		(pin "26"
+			(uuid "e74e4341-34cc-4a18-b6bc-fa5faafcc6e7")
+		)
+		(pin "27"
+			(uuid "9038939e-dbfc-4da7-a6c3-67ecb561340c")
+		)
+		(pin "28"
+			(uuid "c8ba6c64-ef1e-468c-bd0f-6af44883a971")
+		)
+		(pin "29"
+			(uuid "5b813bdf-bb92-4bb7-9e73-0c31bf80567a")
+		)
+		(pin "30"
+			(uuid "d42e58e4-766c-4caa-ba6f-d03113ac2f27")
+		)
+		(pin "31"
+			(uuid "a90d3bec-4b03-4490-a996-0890b5fc4612")
+		)
+		(pin "32"
+			(uuid "44a74bf6-1308-4be9-bb21-710669590984")
+		)
+		(pin "33"
+			(uuid "2946a754-7a5f-4aac-9fff-8bc60a8d5309")
+		)
+		(pin "34"
+			(uuid "c7d219fd-5280-4d1b-8934-ec567073024e")
+		)
+		(pin "35"
+			(uuid "71b826ca-924d-4766-b156-34b93913dc31")
+		)
+		(pin "36"
+			(uuid "9ac9c77e-ef84-40e1-9c55-221048a9623b")
+		)
+		(pin "37"
+			(uuid "f857e926-d98e-4818-a600-35ecf2db59d8")
+		)
+		(pin "38"
+			(uuid "31be6f17-062e-4124-8a70-689178b1a01a")
+		)
+		(pin "39"
+			(uuid "f3405cc6-d355-4737-b2fc-f2e0020fcf78")
+		)
+		(pin "40"
+			(uuid "f0365081-e6bb-4fdd-b0a7-6e9327a75ef6")
+		)
+		(pin "41"
+			(uuid "c31795bd-1823-4e11-91b0-0d7a86e22c4b")
+		)
+		(pin "42"
+			(uuid "e62adaac-d8f1-45fa-bd6d-22cdc4ebee33")
+		)
+		(pin "43"
+			(uuid "f2a3717e-6952-4f34-b4f2-948d3c141453")
+		)
+		(pin "44"
+			(uuid "2843f56e-0c1c-4362-8d1e-bb5aaee729b1")
+		)
+		(pin "45"
+			(uuid "da3af9e3-567d-42a5-b83c-79c58eb0e90e")
+		)
+		(pin "46"
+			(uuid "e5838986-bf01-4302-a8f7-49b2888c75ec")
+		)
+		(pin "47"
+			(uuid "a3cc23c6-022a-4fdb-8064-586e0808c99f")
+		)
+		(pin "48"
+			(uuid "fcb7e5b7-1bb4-411e-b602-70581938738c")
+		)
+		(pin "49"
+			(uuid "51f11e0c-0519-4556-9651-291273ab13bb")
+		)
+		(pin "50"
+			(uuid "5f975bec-bb0d-4d81-880e-770426f7416d")
+		)
+		(pin "51"
+			(uuid "e5afe9d4-0499-42d1-9270-7623a740fe96")
+		)
+		(pin "52"
+			(uuid "237e74b4-c90f-4c5d-bee5-be147764eae8")
+		)
+		(pin "53"
+			(uuid "1137eea0-a01b-4819-abf6-9a400c744b45")
+		)
+		(pin "54"
+			(uuid "81c1e3bc-ec56-4b11-b729-2a63577bca01")
+		)
+		(pin "55"
+			(uuid "f12906c7-5571-4fe4-ba60-a8ae3e5eb11a")
+		)
+		(pin "56"
+			(uuid "ad89f92d-8ed0-47f3-967c-bb7fb46ddb63")
+		)
+		(pin "57"
+			(uuid "be4e9d6a-bee8-403f-8eb8-30a21fc14f06")
+		)
+		(pin "58"
+			(uuid "2fbe0fd7-c7f4-4fe7-b2cc-14b29bad5de3")
+		)
+		(pin "59"
+			(uuid "19e159c9-8381-4704-b150-934dbccffda0")
+		)
+		(pin "60"
+			(uuid "c20b8c1c-b8c3-4d41-b404-6a28d3e64e48")
+		)
+		(pin "61"
+			(uuid "944c8dd2-94a8-4d15-90e8-deadbb4ef842")
+		)
+		(pin "62"
+			(uuid "17c998d8-28f8-4007-8228-487a7c984eb1")
+		)
+		(pin "63"
+			(uuid "48d34f0b-d648-41c5-9a53-87298ab2b1ec")
+		)
+		(pin "64"
+			(uuid "0bc9ed00-2146-4a1d-a1d7-cb17d58d0ac2")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 260 120 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5ebfc231-4e87-41b1-ba9d-cbe7aefdbd82")
+		(property "Reference" "C_dec1"
+			(at 260 117.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100nF"
+			(at 260 122.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 260 125.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 260 127.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "ca7956fe-6502-49c7-b742-b341995a2229")
+		)
+		(pin "2"
+			(uuid "0e443710-4246-4e67-9aa8-e4ccbd023ccb")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_dec1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 270 120 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d7fed64-5346-47ea-a70d-12a37a7e7e4f")
+		(property "Reference" "C_dec2"
+			(at 270 117.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100nF"
+			(at 270 122.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 270 125.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 270 127.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "cf9b4a80-f302-4b08-9e80-b937ee7149c6")
+		)
+		(pin "2"
+			(uuid "f9930d4e-3dd5-49a6-be30-f6b30fe5f63c")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_dec2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 280 120 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "42b7b9ad-cd61-47c4-9c10-cd7b326d792a")
+		(property "Reference" "C_dec3"
+			(at 280 117.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100nF"
+			(at 280 122.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 280 125.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 280 127.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "8c18bf76-b421-42db-a638-ca6c7ede318d")
+		)
+		(pin "2"
+			(uuid "7eb6586b-f194-4714-a4ff-d1d7e57e837d")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_dec3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 290 120 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8d416813-8e37-4493-9efe-2f64c63a933f")
+		(property "Reference" "C_dec4"
+			(at 290 117.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100nF"
+			(at 290 122.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 290 125.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 290 127.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "76a23054-d1eb-4585-9e88-c8a3e423f050")
+		)
+		(pin "2"
+			(uuid "0df7931b-2a77-4c65-885e-7330b72e0155")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_dec4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 310 120 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a5b3aa0c-0509-4ac2-b3b6-e1235d25944b")
+		(property "Reference" "C_bulk_mcu"
+			(at 310 117.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "10uF"
+			(at 310 122.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 310 125.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 310 127.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "d452b672-7e5e-43fe-8df3-8fbb91e0ce75")
+		)
+		(pin "2"
+			(uuid "05ae4e86-c400-414a-bc9a-f3d45ea13679")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_bulk_mcu")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 320 120 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54545ecc-176e-4b51-af3b-2c87c4cc5e85")
+		(property "Reference" "C_vdda"
+			(at 320 117.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100nF"
+			(at 320 122.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 320 125.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 320 127.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "9488f260-411d-4a63-a77b-a19c28b0dd42")
+		)
+		(pin "2"
+			(uuid "3150c11a-96ca-495b-9260-e2f06a9baa58")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_vdda")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 245 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b1611ef6-0abf-4a7a-afac-e4e4d9e10e24")
+		(property "Reference" "#PWR_FLAG"
+			(at 245 67.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 245 72.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 245 77.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "49dc974c-6490-42f2-a50a-90727da8a477")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#PWR_FLAG")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "+3V3"
+		(at 240 70 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "a213b030-eb05-4af6-87d4-0c51dba07699")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 290 130 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b7c3c932-34c6-4139-8008-5d7f30cb847b")
+		(property "Reference" "#GND"
+			(at 290 127.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND"
+			(at 290 132.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 290 137.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "24df3871-f56a-402c-b0c4-c2f85c7da0d2")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "PWM_CH1"
+		(at 320 50 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "249ae0a8-5977-4049-a6aa-679d95bab2ea")
+	)
+	(label "PWM_CH2"
+		(at 320 52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "da1fbf43-047c-4f42-a013-f40ac4e9ab04")
+	)
+	(label "SCL"
+		(at 320 60 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "dd4c3126-a9b1-450b-b6aa-695950fd117e")
+	)
+	(label "SDA"
+		(at 320 62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "7408fcc4-41fd-4684-bde0-10f9f13f957a")
+	)
+	(label "IN1"
+		(at 240 80 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "9536f994-2a97-4e3e-95d8-3baab27e7ed2")
+	)
+	(label "IN2"
+		(at 240 82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "288ca338-152a-433a-ba9f-89737ea7a8b9")
+	)
+	(label "USB_DM"
+		(at 320 70 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "ff5b02fd-8621-455a-bf78-e9978b59af8a")
+	)
+	(label "USB_DP"
+		(at 320 72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "8acb2533-e4b6-4d01-8d88-1e9e56030ff7")
+	)
+	(label "SWDIO"
+		(at 320 80 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "36dc3907-30c0-4d53-83ec-46de3e46eefa")
+	)
+	(label "SWCLK"
+		(at 320 82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "63b22ff9-b3ce-4059-b5e3-86e35d91b756")
+	)
+	(label "NRST"
+		(at 240 100 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "c8d9fac9-97f8-433f-a14c-7de703652411")
+	)
+	(label "BOOT0"
+		(at 240 102 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "fd462c63-9c0e-4042-8491-877f8493a320")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 340 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e079a707-c073-4ec7-a99d-05af288fccfc")
+		(property "Reference" "R_BOOT0"
+			(at 340 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "10k"
+			(at 340 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 340 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 340 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "08eb14e9-ebcf-400a-9535-6ee7287b43b9")
+		)
+		(pin "2"
+			(uuid "9cc56148-31d7-4dd4-a9e9-b5d243a320f6")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_BOOT0")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 360 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e71b03d5-eb39-40a8-8012-d9df8e501a52")
+		(property "Reference" "R_NRST"
+			(at 360 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "10k"
+			(at 360 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 360 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 360 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "ac441fa4-75c0-450f-850f-667a10bafae3")
+		)
+		(pin "2"
+			(uuid "7119597f-e95d-43a9-bdaa-eeb96f20677f")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_NRST")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 370 50 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d220df13-e2b6-4709-a93a-1b8f9c9a37ef")
+		(property "Reference" "C_NRST"
+			(at 370 47.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100nF"
+			(at 370 52.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 370 55.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 370 57.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "a8ae5ba1-112d-42f1-8636-d0daccfc9ed8")
+		)
+		(pin "2"
+			(uuid "d8561aaf-3ab7-45aa-8406-a8dbab2097c4")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_NRST")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 330 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0df9d3e5-a27c-4cfe-8e39-21d14af867b9")
+		(property "Reference" "TP1"
+			(at 330 67.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "+24V"
+			(at 330 72.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 330 75.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 330 77.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "3cb3da6d-0657-4a7f-87f5-c2f1bf29d2ba")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 340 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f2edd627-f04b-4ef5-87b5-a75f62e0e069")
+		(property "Reference" "TP2"
+			(at 340 67.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "+5V"
+			(at 340 72.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 340 75.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 340 77.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "ad86938f-758c-478c-a584-708e4d164a9a")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 350 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96bdac44-1a97-44db-986a-5733b9e0ea1e")
+		(property "Reference" "TP3"
+			(at 350 67.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "+3V3"
+			(at 350 72.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 350 75.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 350 77.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "a1538faa-40d2-4247-8ea2-342cf649cea7")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 360 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1fb4adad-c449-40e3-8c47-7b03618b1447")
+		(property "Reference" "TP4"
+			(at 360 67.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND"
+			(at 360 72.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 360 75.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 360 77.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "108ff53c-973d-489f-bc43-8d190e474930")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 370 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eef84c5f-a212-4285-b4c2-6b7d7a6d0427")
+		(property "Reference" "TP5"
+			(at 370 67.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GATE_CH1"
+			(at 370 72.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 370 75.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 370 77.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "4accf0c6-e907-49fd-8db0-6aea7bb0c67a")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 380 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "70ef5ba5-fd34-4e68-8822-9160f4d52bd2")
+		(property "Reference" "TP6"
+			(at 380 67.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GATE_CH2"
+			(at 380 72.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 380 75.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 380 77.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "8fd756b1-1fd9-4f34-a9f6-363342f6ea41")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 330 80 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dc0f6e04-90c3-473a-a0cb-c45149733e8a")
+		(property "Reference" "TP7"
+			(at 330 77.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PWM_CH1"
+			(at 330 82.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 330 85.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 330 87.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "982f5eba-9282-4da8-94e0-f316cfde5728")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 340 80 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e8de0cf4-7c72-446c-8615-afb90451a630")
+		(property "Reference" "TP8"
+			(at 340 77.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PWM_CH2"
+			(at 340 82.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 340 85.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 340 87.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "9c144eb7-5f88-485d-ba4c-5319d066601c")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 350 80 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6ce0035-ad27-44f4-ba7a-6764dcd9ddc2")
+		(property "Reference" "TP9"
+			(at 350 77.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "SCL"
+			(at 350 82.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 350 85.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 350 87.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "26185fa7-af74-420f-84db-c8f08018bedc")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 360 80 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2a53a3ce-eaeb-4325-97e2-8b8e6eedc78c")
+		(property "Reference" "TP10"
+			(at 360 77.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "SDA"
+			(at 360 82.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 360 85.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 360 87.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "72285cab-0125-4a02-b3ec-42501595967d")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 370 80 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8c5561fd-4385-40fa-824d-ed0f9e72d16d")
+		(property "Reference" "TP11"
+			(at 370 77.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "SWDIO"
+			(at 370 82.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 370 85.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 370 87.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "924ca959-cc1c-4bb0-bd81-b9f3e3731677")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 380 80 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e542d483-eb78-4456-aaa8-efc3e264b319")
+		(property "Reference" "TP12"
+			(at 380 77.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "SWCLK"
+			(at 380 82.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 380 85.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 380 87.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "277e2bab-1e78-477c-bb2e-6b4abaeee382")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 355 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa611cd3-e94f-437d-a742-a2bfd03745cd")
+		(property "Reference" "#GND"
+			(at 355 57.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND"
+			(at 355 62.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 355 67.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "0052cae0-fc82-4cc2-9069-10dc5debeebe")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "+3V3"
+		(at 325 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "57e895b2-1715-4e92-8080-98c92ebc431a")
+	)
+	(label "NRST"
+		(at 365 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "e2df30b0-0eab-416b-b538-c12bd2ba7e7c")
+	)
+	(label "BOOT0"
+		(at 335 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "91b9e1e9-de7e-4c93-976e-839ed9720a36")
+	)
+	(symbol
+		(lib_id "Driver_FET:LM5106SD")
+		(at 425 45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d0fecbec-6f64-4d53-91a2-db3760a8d803")
+		(property "Reference" "U5"
+			(at 425 42.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "Driver HS CH1"
+			(at 425 47.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Package_SON:WSON-10-1EP_4x4mm_P0.8mm_EP2.6x3mm_ThermalVias"
+			(at 425 50.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 425 52.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "a0cb887c-a97b-40db-a67b-1c5644373c50")
+		)
+		(pin "2"
+			(uuid "7044e1cb-6213-4888-8081-a5f1c916bae2")
+		)
+		(pin "3"
+			(uuid "f1bb7ed2-78d2-4a0f-a339-2470f43edf7e")
+		)
+		(pin "4"
+			(uuid "733f16b9-3dc3-4ba7-8da2-ca5bddb87145")
+		)
+		(pin "5"
+			(uuid "3cbe0891-99a5-4f1e-889c-be62811635b1")
+		)
+		(pin "6"
+			(uuid "78f8d32e-d00e-47ee-9a4c-1e178617bbc9")
+		)
+		(pin "7"
+			(uuid "71a40074-e9a3-4426-99bf-6a2d75ac0081")
+		)
+		(pin "8"
+			(uuid "26c83312-384d-4e48-90b5-c1374f7956d7")
+		)
+		(pin "9"
+			(uuid "693db220-a9c3-440d-9ac8-fae8902f081d")
+		)
+		(pin "10"
+			(uuid "0dc56119-10a5-44e8-b3c2-3d79cbb99ae5")
+		)
+		(pin "11"
+			(uuid "98899314-ffeb-4c11-9ee7-93baf5dec143")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Q_NMOS")
+		(at 455 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e9b0328-3b0f-476c-aa1d-2c3749a371dd")
+		(property "Reference" "Q1"
+			(at 455 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "N-MOS 100V CH1"
+			(at 455 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-3_TabPin2"
+			(at 455 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 455 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "D"
+			(uuid "73b33b42-72be-44af-ac25-d97d6ecbc8b6")
+		)
+		(pin "G"
+			(uuid "bfb996dd-e254-41ef-ad7c-53596c5d3837")
+		)
+		(pin "S"
+			(uuid "268ec4a3-6dfb-400a-a6e1-2846a975bde7")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 470 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cead9ad6-f3d5-46cf-9eef-a1dcb5445459")
+		(property "Reference" "D2"
+			(at 470 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "Schottky 100V CH1"
+			(at 470 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Diode_SMD:D_SMC"
+			(at 470 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 470 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "2b4470f8-1ca3-4098-b704-1e808a896410")
+		)
+		(pin "2"
+			(uuid "9c60ce94-d2ce-4050-bbda-57c02011c9ec")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 440 35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d30ad153-57e6-464d-8957-ff74379dcd97")
+		(property "Reference" "R_gate1"
+			(at 440 32.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "10R"
+			(at 440 37.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 440 40.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 440 42.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "5a5735ad-3ed2-476e-b9ab-18e9aa710af0")
+		)
+		(pin "2"
+			(uuid "f92580d8-e884-4a42-8e9d-f72a74af61fc")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_gate1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 445 50 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0dba2e76-fd37-455f-a837-ebec77637580")
+		(property "Reference" "R_pd1"
+			(at 445 47.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100k"
+			(at 445 52.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 445 55.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 445 57.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "7c8e2b45-ef17-454e-96ec-ff7ef87912e5")
+		)
+		(pin "2"
+			(uuid "80188526-de17-4969-a9ad-a77e6c8006e9")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_pd1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 405 45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f95d37dc-1319-4d33-a2c2-a19c8d708d1c")
+		(property "Reference" "#PWR_FLAG"
+			(at 405 42.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 405 47.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 405 52.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "985729e6-8bc5-484b-bdd3-8454655cd4ae")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#PWR_FLAG")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "+24V_PROT"
+		(at 400 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "d97e4cfd-a88e-45da-a322-f006ed3a0906")
+	)
+	(label "PWM_CH1"
+		(at 400 50 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "b742ff42-0201-49e1-858b-272fd23cefff")
+	)
+	(label "GATE_CH1"
+		(at 440 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "ae8e5644-d2b4-4a16-b810-076206e4ffe9")
+	)
+	(label "+24V_FIELD"
+		(at 475 35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "def282fe-463f-4462-9ca9-bf0746ed79c0")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 425 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c825a7fd-5dfc-4410-b451-2cf52dfb936c")
+		(property "Reference" "#GND"
+			(at 425 57.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND"
+			(at 425 62.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 425 67.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "7f501862-44f8-4a6e-a12e-26b8522b4c55")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Driver_FET:LM5106SD")
+		(at 505 45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7acd7bfb-cf2e-4367-98d9-259a06867872")
+		(property "Reference" "U6"
+			(at 505 42.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "Driver HS CH2"
+			(at 505 47.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Package_SON:WSON-10-1EP_4x4mm_P0.8mm_EP2.6x3mm_ThermalVias"
+			(at 505 50.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 505 52.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "1baa0c46-3aa0-4f10-8805-b668e240e878")
+		)
+		(pin "2"
+			(uuid "12114f76-0cde-4811-a4a8-45acfc598325")
+		)
+		(pin "3"
+			(uuid "50753d2c-e09b-41ab-a83e-31260efa0ebe")
+		)
+		(pin "4"
+			(uuid "3a31cb89-acb4-4258-b87e-1b5bc5bdee61")
+		)
+		(pin "5"
+			(uuid "3663434d-7ba9-41d0-885f-249b04c3b491")
+		)
+		(pin "6"
+			(uuid "9fb0733f-34eb-4da3-bb42-8cb5564d059d")
+		)
+		(pin "7"
+			(uuid "ca503d23-c51d-4284-8583-fffdb78a3f4a")
+		)
+		(pin "8"
+			(uuid "8e5b6ef3-9c99-4a8b-a8a9-c1062678f168")
+		)
+		(pin "9"
+			(uuid "8022d4de-de06-4f72-9d1e-451ebf735478")
+		)
+		(pin "10"
+			(uuid "e5b323fc-c588-4dbb-bacc-4990c102b743")
+		)
+		(pin "11"
+			(uuid "d2fb503a-5ce9-4871-9e8e-f4696c563f5c")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Q_NMOS")
+		(at 535 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "58900eb6-18f8-44d1-98ce-ad41c40c901a")
+		(property "Reference" "Q2"
+			(at 535 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "N-MOS 100V CH2"
+			(at 535 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-3_TabPin2"
+			(at 535 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 535 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "D"
+			(uuid "0ca68c73-8631-48ce-b4c7-58e8379c6bfe")
+		)
+		(pin "G"
+			(uuid "dc1f4d32-aabe-49df-a9f4-f1a0312edd1a")
+		)
+		(pin "S"
+			(uuid "f2716c1b-9acc-4bea-9c4c-f30b3720301f")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "Q2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 550 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c83514e3-e690-49ec-9fdd-9176d5023d1f")
+		(property "Reference" "D3"
+			(at 550 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "Schottky 100V CH2"
+			(at 550 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Diode_SMD:D_SMC"
+			(at 550 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 550 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "a357b981-704d-4187-b527-b9183604f3b4")
+		)
+		(pin "2"
+			(uuid "8f1bfa42-f427-49ab-abf4-d7afa686f7e2")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 520 35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25d526a6-079e-4cb1-852e-86b9e71820c3")
+		(property "Reference" "R_gate2"
+			(at 520 32.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "10R"
+			(at 520 37.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 520 40.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 520 42.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "b30c6bc0-e147-41a1-8af2-13e2f6372f3c")
+		)
+		(pin "2"
+			(uuid "892fe340-7b2a-47de-91e8-3e9e8d034935")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_gate2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 525 50 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a9d745b-c120-4e39-8581-8dc0d78d7f6c")
+		(property "Reference" "R_pd2"
+			(at 525 47.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100k"
+			(at 525 52.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 525 55.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 525 57.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "44529516-9c54-4a6f-ae4e-6b860920ba56")
+		)
+		(pin "2"
+			(uuid "b8ebf5d6-303d-40c3-97e8-efaca00fd034")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_pd2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 485 45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07206d95-edb0-4731-b267-d4034d205c57")
+		(property "Reference" "#PWR_FLAG"
+			(at 485 42.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 485 47.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 485 52.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "a155e2b5-726f-4e62-bc88-59ce17ba185b")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#PWR_FLAG")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "+24V_PROT"
+		(at 480 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "ffca62e7-ec5b-4794-ad36-3afcecb1d0a1")
+	)
+	(label "PWM_CH2"
+		(at 480 50 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "03dd5968-0083-4eba-9495-386339171d97")
+	)
+	(label "GATE_CH2"
+		(at 520 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "7974d354-bcab-4f83-adc9-5125706cfc73")
+	)
+	(label "+24V_FIELD"
+		(at 555 35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "0a064f27-71ab-4198-9390-6800a522b101")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 505 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "acea08ea-2e3b-4f5b-8684-319eccd60457")
+		(property "Reference" "#GND"
+			(at 505 57.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND"
+			(at 505 62.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 505 67.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "b0c022e1-19c0-49d7-9445-bfbcb4c78f3d")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Isolator:PC817")
+		(at 585 35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e986aee6-1e78-4a50-a06c-6a08eb5fde2b")
+		(property "Reference" "U3"
+			(at 585 32.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PC817 CH1"
+			(at 585 37.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
+			(at 585 40.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 585 42.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "7a0edf3c-04cc-4bf6-8ce6-1640fbca7e48")
+		)
+		(pin "2"
+			(uuid "f47f0165-21d8-4a3c-88ba-1da7dc5ca674")
+		)
+		(pin "3"
+			(uuid "8c730129-9b90-4ce6-8169-749a152bba6a")
+		)
+		(pin "4"
+			(uuid "30f0a6b5-e22b-4cda-a48d-dfc5c154e8d5")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 575 30 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d2187657-a7cd-49e6-acbb-0406f20d8e14")
+		(property "Reference" "R_in1"
+			(at 575 27.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "1.5k/1W"
+			(at 575 32.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+			(at 575 35.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 575 37.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "84f6b8a4-bfa6-46c1-a5cf-04ce9a89fca6")
+		)
+		(pin "2"
+			(uuid "6a43f8af-af0b-4bf2-8e47-f544eb59e2e9")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_in1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:1N4148")
+		(at 595 30 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a3fe3fb4-568f-466d-a26e-c1bf3ac6b100")
+		(property "Reference" "D4"
+			(at 595 27.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "1N4148"
+			(at 595 32.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 595 35.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 595 37.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "7711a505-46d0-4143-a32a-c480851bd54b")
+		)
+		(pin "2"
+			(uuid "056449c4-c7ac-41e6-b9e0-22bc350f337a")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 610 30 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "67fad8bf-6d5c-4437-b3e9-f74c39a32b18")
+		(property "Reference" "R_col1"
+			(at 610 27.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "10k"
+			(at 610 32.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 610 35.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 610 37.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "a04b5066-69cb-4f58-9593-1a9fd9626ea8")
+		)
+		(pin "2"
+			(uuid "a36c1574-b8a2-49fd-8cd0-d1e738974574")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_col1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 615 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8b2999ff-c5a3-4b5f-bc61-b0962999abce")
+		(property "Reference" "C_filtro1"
+			(at 615 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100nF"
+			(at 615 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 615 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 615 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "36c70cdd-5e37-4e97-9c70-e0325b0e0565")
+		)
+		(pin "2"
+			(uuid "72b435c9-0d51-4852-acf8-235caa6b709f")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_filtro1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND_ISO")
+		(at 585 45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5620484a-a9da-421b-b0e2-9b453d1855d5")
+		(property "Reference" "#GND_ISO"
+			(at 585 42.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND_ISO"
+			(at 585 47.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 585 52.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "b68f81f2-e93b-4067-a372-a778f1636b42")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND_ISO")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "IN1"
+		(at 620 35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "a7c743bf-8312-4890-84bf-6d8e528f92e5")
+	)
+	(symbol
+		(lib_id "Isolator:PC817")
+		(at 585 65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "74c679fa-1a3a-478e-b729-80f47eb136db")
+		(property "Reference" "U4"
+			(at 585 62.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PC817 CH2"
+			(at 585 67.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Package_DIP:DIP-4_W7.62mm"
+			(at 585 70.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 585 72.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "ab6533b2-71de-4acf-9032-b4a1e03ebd84")
+		)
+		(pin "2"
+			(uuid "00f92e52-164c-4214-85a5-87609a931d5f")
+		)
+		(pin "3"
+			(uuid "7d9e065c-de5c-4c4b-bfdb-2fe8e94c83fe")
+		)
+		(pin "4"
+			(uuid "7b82ab22-bc38-45d5-8aec-4264551c03d3")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 575 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f9b431f-4009-47cd-887a-a6e501b2b629")
+		(property "Reference" "R_in2"
+			(at 575 57.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "1.5k/1W"
+			(at 575 62.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+			(at 575 65.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 575 67.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "cdd077f5-cbe9-4ad3-a6d9-1b85ee13035e")
+		)
+		(pin "2"
+			(uuid "f56d62aa-c243-48bb-a548-61c423785360")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_in2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:1N4148")
+		(at 595 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e57e6d9a-a3b0-4b98-9de9-33a49fd3739b")
+		(property "Reference" "D5"
+			(at 595 57.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "1N4148"
+			(at 595 62.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 595 65.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 595 67.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "a4786ba8-b27f-4a7c-91ed-b11c9efc26c7")
+		)
+		(pin "2"
+			(uuid "56ec9e00-f3f1-4e10-8b5d-1f08346b4204")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 610 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a1d9489-6e62-4c9f-b96c-f61cc1231e97")
+		(property "Reference" "R_col2"
+			(at 610 57.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "10k"
+			(at 610 62.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 610 65.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 610 67.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "9d04a6ca-b4f4-4bf2-9218-e68c6b3cdaaf")
+		)
+		(pin "2"
+			(uuid "646c88b9-e917-4f62-bc15-2a65275ab487")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_col2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 615 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a9cf0bdf-d868-40fa-86b9-8d75ed4de8fd")
+		(property "Reference" "C_filtro2"
+			(at 615 67.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100nF"
+			(at 615 72.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 615 75.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 615 77.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "53324f69-108a-44e6-9a5b-559319922f72")
+		)
+		(pin "2"
+			(uuid "cbab6b07-81d7-4179-b7d7-5209c95f819c")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_filtro2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND_ISO")
+		(at 585 75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e4d3c956-e15b-4bec-9b23-2e50e951895d")
+		(property "Reference" "#GND_ISO"
+			(at 585 72.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND_ISO"
+			(at 585 77.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 585 82.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "60fed4c7-0731-4f66-9847-8ae61781023d")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND_ISO")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "IN2"
+		(at 620 65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "8f61f7b9-39c5-4d1b-abee-160f22967f19")
+	)
+	(label "+24V_FIELD"
+		(at 560 35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "7de30597-6398-4096-9f9e-ed9663e60b2b")
+	)
+	(label "+3V3"
+		(at 560 50 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "18a0c74b-355c-4ff3-b0fc-fc5f436e553c")
+	)
+	(symbol
+		(lib_id "Sensor:BME280")
+		(at 670 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d3e4461e-6ee2-4249-8907-3d80d4434657")
+		(property "Reference" "U2"
+			(at 670 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "BME280"
+			(at 670 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering"
+			(at 670 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 670 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "9436af78-6b56-427d-a905-e6fb4c7946fc")
+		)
+		(pin "2"
+			(uuid "e9f043e4-8348-49cc-b8c4-c19dff3ab3fd")
+		)
+		(pin "3"
+			(uuid "ab62ed2f-2c66-43e7-9cb9-25f7d016860c")
+		)
+		(pin "4"
+			(uuid "5079d5a0-08e2-493a-a63e-80c82675552d")
+		)
+		(pin "5"
+			(uuid "30d73d60-e197-4caa-9ed8-8b732d3fc422")
+		)
+		(pin "6"
+			(uuid "db614ece-fbce-48e9-ad5a-2bbcc6963971")
+		)
+		(pin "7"
+			(uuid "e577047c-7a03-4416-8876-008334370535")
+		)
+		(pin "8"
+			(uuid "8329ee0c-334d-4080-a15b-c27c7a97f098")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 655 30 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e642bcc6-f586-4670-b01d-74595505e853")
+		(property "Reference" "R_I2C1"
+			(at 655 27.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "4.7k"
+			(at 655 32.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 655 35.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 655 37.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "4d140b9f-d3f2-4fc9-bbea-a56091db0971")
+		)
+		(pin "2"
+			(uuid "8af99070-b8f4-46e8-80b8-c8a29fc3b1bc")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_I2C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 685 30 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e2e5be74-cfaa-41e0-bc60-dc36d9f0dabc")
+		(property "Reference" "R_I2C2"
+			(at 685 27.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "4.7k"
+			(at 685 32.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 685 35.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 685 37.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "f2c92ca7-cef3-45f9-84e5-56e41b0a68fd")
+		)
+		(pin "2"
+			(uuid "999cf03a-79e5-413c-a797-8d34ecd6d42f")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_I2C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 675 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "be0c19a6-098d-43c5-a452-01746804faad")
+		(property "Reference" "C_bme"
+			(at 675 57.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "100nF"
+			(at 675 62.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 675 65.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 675 67.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "c5911b05-3459-4547-9f51-4330a30f1622")
+		)
+		(pin "2"
+			(uuid "b35db976-82b3-4d78-8b07-eabfee31adac")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "C_bme")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 645 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9c1d10e9-719f-44c2-973d-dee252bbf014")
+		(property "Reference" "#PWR_FLAG"
+			(at 645 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 645 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 645 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "0e362b65-2274-41ab-b6be-8d965e9e9bec")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#PWR_FLAG")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "+3V3"
+		(at 640 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "2f69061d-7cfc-4db8-913f-32a59ccd4ad2")
+	)
+	(label "SCL"
+		(at 690 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "d2dfab53-0198-4c27-b0fd-2a99e4fb5aa2")
+	)
+	(label "SDA"
+		(at 690 42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "7877955c-63e6-4936-8bd3-6963eca4c8c8")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 670 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e0b99d30-d127-4fa3-952f-2adfc9124864")
+		(property "Reference" "#GND"
+			(at 670 67.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND"
+			(at 670 72.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 670 77.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "bfadf337-0237-4980-91f1-59028132c225")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:USB_C_Receptacle")
+		(at 750 50 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "752ebc40-f582-4337-9bf6-dc4b8424fb50")
+		(property "Reference" "J1"
+			(at 750 47.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "USB-C"
+			(at 750 52.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_Amphenol_12401548E4-2A"
+			(at 750 55.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 750 57.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "A1"
+			(uuid "93723027-a7dd-4ddc-b97f-8618078c39e3")
+		)
+		(pin "A2"
+			(uuid "1069f537-2c6a-4538-958e-7a1afd782563")
+		)
+		(pin "A3"
+			(uuid "0627824b-3296-42a6-8e38-9a993ea73b89")
+		)
+		(pin "A4"
+			(uuid "d3f8e9ab-c396-4247-9a12-c94b9d9d9161")
+		)
+		(pin "A5"
+			(uuid "f8698ecc-be28-4627-8ffa-b342d2669ffb")
+		)
+		(pin "A6"
+			(uuid "cb014437-7955-41f7-bc9a-02f083d94f29")
+		)
+		(pin "A7"
+			(uuid "52b86171-b112-45b0-9c05-fe7ad5877089")
+		)
+		(pin "A8"
+			(uuid "104272ef-62c0-43f9-80f2-b610fb2c4999")
+		)
+		(pin "A9"
+			(uuid "81ea7e7b-6a64-4f77-8a03-020592b7d3e4")
+		)
+		(pin "A10"
+			(uuid "6af4bcae-c0e1-4203-a759-036dfe7e1683")
+		)
+		(pin "A11"
+			(uuid "73fde0d6-c9c1-4780-b32d-ed1437201a05")
+		)
+		(pin "A12"
+			(uuid "3f77e1b0-80bf-46bd-a303-dddc0cadad1f")
+		)
+		(pin "B1"
+			(uuid "f60040a5-ac00-45d9-9ad8-5900114f016c")
+		)
+		(pin "B2"
+			(uuid "a52f0078-ea53-4cb9-94f3-c6d25fb1cf89")
+		)
+		(pin "B3"
+			(uuid "0ce90d24-8eab-4cb8-af08-347f273aa755")
+		)
+		(pin "B4"
+			(uuid "73ef1e54-6839-4286-b5ff-77a2fb66cc4f")
+		)
+		(pin "B5"
+			(uuid "8b403ea7-2af9-4101-a248-dbaedfc4ea05")
+		)
+		(pin "B6"
+			(uuid "5fa6dfb9-2791-44dc-ba68-4d1d6ef149dc")
+		)
+		(pin "B7"
+			(uuid "8030368b-14cb-41e7-9715-cc6118b8e920")
+		)
+		(pin "B8"
+			(uuid "8a0d6dfa-8b4d-447e-b46e-3d16c5a995d0")
+		)
+		(pin "B9"
+			(uuid "8eac5794-1ce5-4917-8b09-3fa753e2a9da")
+		)
+		(pin "B10"
+			(uuid "b6c71920-fd3e-49cc-9dab-b489b5066f9f")
+		)
+		(pin "B11"
+			(uuid "1a9ad3ba-3ba9-4cd6-b032-b54d23468cb5")
+		)
+		(pin "B12"
+			(uuid "064448f4-e7a8-4e82-9dcd-77249dca0da8")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Protection:USBLC6-2SC6")
+		(at 780 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a95ef5ca-f7b3-4ff9-8973-006b84421803")
+		(property "Reference" "D1"
+			(at 780 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "USBLC6-2SC6"
+			(at 780 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 780 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 780 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "0b499ba0-5739-4cdf-a973-feb81d6d18e6")
+		)
+		(pin "2"
+			(uuid "6f6e52f0-24e5-4e34-93d1-89817f37f96d")
+		)
+		(pin "3"
+			(uuid "de4fa106-0bfc-4ca4-810f-3d3b2688dff8")
+		)
+		(pin "4"
+			(uuid "af9ac4bf-5100-4b21-953b-7eca96f09995")
+		)
+		(pin "5"
+			(uuid "90ada832-5ffb-4fe4-a0a3-7e7e3c80efbe")
+		)
+		(pin "6"
+			(uuid "2b2665f7-9b88-4a76-b598-6dbac107ac5b")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 735 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e9a50307-10d8-4419-8954-85c79025f88d")
+		(property "Reference" "R_CC1"
+			(at 735 57.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "5.1k"
+			(at 735 62.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 735 65.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 735 67.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "b385dc5c-50a6-4867-b790-bdf622c78ee5")
+		)
+		(pin "2"
+			(uuid "675685c4-7c72-4734-bba1-f17f8cbe866a")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_CC1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 765 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f51c08f6-bf69-4d0d-9365-090cc75b506d")
+		(property "Reference" "R_CC2"
+			(at 765 57.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "5.1k"
+			(at 765 62.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 765 65.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 765 67.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "5e356a83-26cf-4478-af0e-41acdca086df")
+		)
+		(pin "2"
+			(uuid "106a6e61-0e70-4e33-a77a-422614e45feb")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "R_CC2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 725 50 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d19a4e6-1360-4797-a4f3-a86ae49d19b1")
+		(property "Reference" "#PWR_FLAG"
+			(at 725 47.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 725 52.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 725 57.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "ae84b095-c24d-4d17-9e4e-17a9cc9e92d2")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#PWR_FLAG")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "USB_DM"
+		(at 785 45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "e501fc8b-e67e-457b-b44a-c4f6190a8ee7")
+	)
+	(label "USB_DP"
+		(at 785 47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "206ebde6-d2e2-4de4-aeca-182c77acb5bc")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 750 70 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3a622d10-9b2d-49a9-8663-813c9969811f")
+		(property "Reference" "#GND"
+			(at 750 67.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND"
+			(at 750 72.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 750 77.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "b56ed06c-3b5e-4311-8975-2040815430fe")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_ARM_JTAG_SWD_10")
+		(at 830 45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a0ce012a-efeb-49f7-852c-2af284713132")
+		(property "Reference" "J2"
+			(at 830 42.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "SWD"
+			(at 830 47.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical"
+			(at 830 50.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 830 52.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "4008d081-971b-418d-bc33-bef534d3f3de")
+		)
+		(pin "2"
+			(uuid "5af86dba-4154-4550-a4e8-da62178a8b65")
+		)
+		(pin "3"
+			(uuid "c99e13b6-ff56-44be-8a7c-6160ebb24c0c")
+		)
+		(pin "4"
+			(uuid "ff2be8c3-f0f9-4e5e-a057-f18b6d477572")
+		)
+		(pin "5"
+			(uuid "feed524b-259a-4f8a-b535-e921b75245d9")
+		)
+		(pin "6"
+			(uuid "e3551be3-9459-4f2b-a433-79cb47827537")
+		)
+		(pin "7"
+			(uuid "894c3b2c-1921-45b1-8051-0fec49cd514b")
+		)
+		(pin "8"
+			(uuid "47984942-c75a-4edf-9b14-37a355b33c26")
+		)
+		(pin "9"
+			(uuid "cea321e3-f40e-482d-906c-5e4b7c53526e")
+		)
+		(pin "10"
+			(uuid "2b0d2a47-7ebb-432f-ae80-6f8d7b3d7820")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 805 45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f985c6af-d177-478d-9b18-ce93b130b50c")
+		(property "Reference" "#PWR_FLAG"
+			(at 805 42.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 805 47.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 805 52.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "bb2dbb94-6b2d-45cb-8cb4-e496f7c9cabf")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#PWR_FLAG")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "+3V3"
+		(at 800 45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "74cd4867-1d6f-4ef1-9542-71c53e07e01e")
+	)
+	(label "SWDIO"
+		(at 850 45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "61ac2bf2-f50b-40e8-b87b-c4cebd44332a")
+	)
+	(label "SWCLK"
+		(at 850 47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "7e1db5c1-95aa-48ec-a432-751a56163682")
+	)
+	(label "NRST"
+		(at 850 49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		(uuid "f0e71974-1b87-4641-b959-b0711f98f0ce")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 830 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8c82698d-741a-4b17-a554-4664f7b92fb3")
+		(property "Reference" "#GND"
+			(at 830 57.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND"
+			(at 830 62.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 830 67.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "14a63c6e-bc94-4cf5-91f1-25c57311dc36")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Screw_Terminal:Mini_Fit_5.0mm")
+		(at 900 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "74db76b6-5ac3-4446-a1aa-a6a891d1128e")
+		(property "Reference" "J3"
+			(at 900 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "OUT_CH1"
+			(at 900 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal"
+			(at 900 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 900 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "44974505-9dc6-4e95-ab8e-fe80c12e01aa")
+		)
+		(pin "2"
+			(uuid "5653c4ab-a30a-4830-b438-f4cbd8f1f3f9")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Screw_Terminal:Mini_Fit_5.0mm")
+		(at 920 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "32ead40d-8bff-4cc5-b0a1-61229bc63950")
+		(property "Reference" "J4"
+			(at 920 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "OUT_CH2"
+			(at 920 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal"
+			(at 920 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 920 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "a62c8a86-25c4-47f4-8967-ba662cedb318")
+		)
+		(pin "2"
+			(uuid "bb1334c1-aae5-4c5b-8306-b83a48b873c1")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Screw_Terminal:Mini_Fit_5.0mm")
+		(at 940 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0bae8218-c47d-46be-b0f5-ef17e11c23d9")
+		(property "Reference" "J5"
+			(at 940 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "FIELD"
+			(at 940 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4_1x04_P5.00mm_Horizontal"
+			(at 940 45.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 940 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "81dab225-1ad1-4a6e-90c3-7ab77ae7f3ab")
+		)
+		(pin "2"
+			(uuid "ee6cefb7-967f-4acb-b5b9-1b6ea51beab1")
+		)
+		(pin "3"
+			(uuid "dcc5c708-9995-459f-80f5-a929827c5fe9")
+		)
+		(pin "4"
+			(uuid "7ac1a0b8-0d3f-49b2-8bbe-6341e8400683")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 905 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cb747dbb-dd3c-4628-85fa-e67115853e8a")
+		(property "Reference" "TP13"
+			(at 905 57.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "OUT_CH1"
+			(at 905 62.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 905 65.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 905 67.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "8c73795d-d4b0-4b21-be4e-6a894a3b7302")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 925 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f471b4e8-f436-4857-babd-789dceadc8be")
+		(property "Reference" "TP14"
+			(at 925 57.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "OUT_CH2"
+			(at 925 62.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 925 65.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 925 67.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "34ffdf34-df63-41b3-90fa-4dd929962b41")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "TP14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 885 40 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9692dd1e-975c-43f2-bcd1-8fb9faadcb4b")
+		(property "Reference" "#PWR_FLAG"
+			(at 885 37.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 885 42.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 885 47.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "319678e6-3522-40b2-af10-79e447e21a15")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#PWR_FLAG")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "+24V_FIELD"
+		(at 880 40 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		(uuid "e32af592-d209-4afa-9965-82fb40be5f9d")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 920 50 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3aed9b56-6d4a-41a7-a292-91c08017b3c1")
+		(property "Reference" "#GND"
+			(at 920 47.46 0)
+			(hide no)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Value" "GND"
+			(at 920 52.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(property "Datasheet" ""
+			(at 920 57.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+		)
+		(pin "1"
+			(uuid "2f50cc3b-23da-4433-8b5a-ac1b464bb143")
+		)
+		(instances
+			(project "stm32-industrial-controller"
+				(path "/a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+					(reference "#GND")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

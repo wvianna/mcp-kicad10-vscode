@@ -1,0 +1,45 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "placeholder",
+			"type": "shell",
+			"command": "true"
+		},
+		{
+			"label": "sha256 bom-preliminar",
+			"type": "shell",
+			"command": "sha256sum /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller/hardware/bom/bom-preliminar.md"
+		},
+		{
+			"label": "check datasheets and kicad files",
+			"type": "shell",
+			"command": "ls -d /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller/docs/datasheets 2>/dev/null; find /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller -iname '*.kicad_sch' -o -iname '*.kicad_pcb' -o -iname '*.pdf' | head; echo '--- fim'"
+		},
+		{
+			"label": "check bom dir and decisions file",
+			"type": "shell",
+			"command": "ls /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller/hardware/bom/ /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller/docs/calculations/ && find /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller -name 'decisions.md' -o -name 'memorial*'"
+		},
+		{
+			"label": "check remaining dirs",
+			"type": "shell",
+			"command": "ls /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller/simulation/ /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller/tests/ /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller/requirements/ /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller/handoffs/active/ /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller/handoffs/archive/ 2>/dev/null"
+		},
+		{
+			"label": "locate memorial",
+			"type": "shell",
+			"command": "find /home/william/git/mcp-kicad10-vscode -iname '*memorial-prompt-test*' -not -path '*/node_modules/*' 2>/dev/null | head -5"
+		},
+		{
+			"label": "full docs listing",
+			"type": "shell",
+			"command": "ls /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller/docs/ /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller/docs/architecture/ && ls /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller/tasks/ 2>/dev/null"
+		},
+		{
+			"label": "list ipc dir",
+			"type": "shell",
+			"command": "ls -R /home/william/git/mcp-kicad10-vscode/projects/stm32-industrial-controller/docs/ipc/ 2>/dev/null | head -30"
+		}
+	]
+}

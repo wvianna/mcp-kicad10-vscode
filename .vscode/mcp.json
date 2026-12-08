@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "kicad": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${workspaceFolder}/KiCAD-MCP-Server/dist/index.js"],
+      "env": {
+        "NODE_ENV": "production",
+        "KICAD_PYTHON": "${workspaceFolder}/KiCAD-MCP-Server/.venv/bin/python",
+        "LOG_LEVEL": "info",
+        "KICAD_AUTO_LAUNCH": "false",
+        "KICAD_MCP_DEV": "0"
+      }
+    }
+  }
+}

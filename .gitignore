@@ -1,0 +1,85 @@
+# ---------------------------------------------------------------------------
+# Clone do servidor (repositório independente, origin mixelpixx/KiCAD-MCP-Server)
+# Fora do versionamento deste workspace: ver AGENTS.md, seção 3.
+# ---------------------------------------------------------------------------
+/KiCAD-MCP-Server/
+
+# ---------------------------------------------------------------------------
+# Node.js
+# ---------------------------------------------------------------------------
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+# ---------------------------------------------------------------------------
+# Python — ambientes virtuais e cache
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------------------
+# Cobertura e artefatos de teste
+# ---------------------------------------------------------------------------
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+coverage.json
+
+# ---------------------------------------------------------------------------
+# KiCad — estado local e saídas geradas
+# Os arquivos de projeto (.kicad_pro/.kicad_sch/.kicad_pcb) são versionados.
+# ---------------------------------------------------------------------------
+*.kicad_prl
+.mcp-backups/
+~*.lck
+fp-info-cache
+drc*.rpt
+bom.csv
+*.net
+
+# Fabricação
+gerbers/
+gerbers_*/
+*-Gerbers/
+*.gbr
+*.gtl
+*.gbl
+*.gts
+*.gbs
+*.gto
+*.gbo
+*.gba
+*.gta
+*.gm1
+*.gm2
+*.drl
+*.gbrjob
+*.pos
+
+# ---------------------------------------------------------------------------
+# Sistema operacional / editores
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+*.code-workspace
+
+# ---------------------------------------------------------------------------
+# Logs
+# ---------------------------------------------------------------------------
+*.log
